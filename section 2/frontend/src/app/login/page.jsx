@@ -2,7 +2,8 @@ import React from 'react'
 
 const Login = () => {
     return (
-        <div className="mt-7 w-1/3 mx-auto bg-cyan-300 border border-gray-200 rounded-xl shadow-2xs dark:bg-fuchsia-500 dark:border-neutral-700">
+        
+        <div className="mt-7 w-1/3 mx-auto bg-cyan-400 border border-gray-200 rounded-xl shadow-2xs bg dark:border-neutral-700">
             <div className="p-4 sm:p-7">
                 <div className="text-center">
                     <h1 className="block text-2xl font-bold text-gray-800 dark:text-white">
@@ -163,8 +164,6 @@ const Login = () => {
             </div>
         </div>
 
-            
-       
     )
 }
 
