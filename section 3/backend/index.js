@@ -1,3 +1,5 @@
+const cors = require('cors'); //cross origin resource sharing middleware
+
 const express = require('express'); // Import the Express library
 
 const UserRouter = require('./routers/userRouter');
@@ -9,6 +11,9 @@ const app = express(); // Create an express application
 const PORT = 5000; // Define the part number
 
 // Middleware -
+app.use(cors({ 
+    origin:'*', //allow request from any origin
+}))
 app.use(express.json()); //Parse json request bodies
 app.use('/user', UserRouter)
 app.use('/product', ProductRouter)

@@ -11,6 +11,7 @@ const Home = () => {
         <h1>Hello</h1>
       <a href='/login'>Login</a>
       <Navbar/>
+      
       <Btn />
       <Btn />
       <Btn />

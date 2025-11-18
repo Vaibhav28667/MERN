@@ -90,4 +90,10 @@ router.get('/getbyemail/:email', (req, res) => {
 
 })
 
+
+router.post('/authenticate',(req,res) => {
+    console.log(req.body);
+    
+})
+
 module.exports = router;
