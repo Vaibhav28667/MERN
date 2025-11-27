@@ -11,6 +11,9 @@ const LoginSchema = Yup.object().shape({
 })
 
 const Login = () => {
+
+    const router = useRouter();
+
     const loginForm = useFormik({
         initialValues: {
             email: '',
@@ -22,13 +25,16 @@ const Login = () => {
             axios.post('http://localhost:5000/user/authenticate', values)
                 .then((result) => {
                     toast.success("Login Successfully");
-                    resetForm();
+                    // console.log(result.data);
+                    localStorage.setItem('userToken', result.data.token)
+                    localStorage.setItem('UserToken',result.data.token)
+                    Router.push('/login');
                 }).catch((err) => {
                     console.log(err);
                     toast.error("Login failed")
                 })
 
-         },
+        },
         validationSchema: LoginSchema,
 
     })
